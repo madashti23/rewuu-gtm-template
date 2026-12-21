@@ -13,7 +13,7 @@
 # limitations under the License.
 
 homepage: "https://rewuu.com"
-documentation: "https://rewuu.com/integrations"
+documentation: "https://rewuu.com/integrations/google-tag-manager"
 versions:
   - sha: c3276c74c8480363c6a39ebfc801d288ade61fcb
     changeNotes: "Initial release."
